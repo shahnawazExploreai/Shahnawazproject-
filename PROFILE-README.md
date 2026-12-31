@@ -1,6 +1,6 @@
 # Hi, I'm Shahnawaz Hussain 👋
 
-### 🤖 Aspiring AI/ML Engineer | 🎬 YouTube Creator | 🇮🇳 India
+### 🤖 AI/ML Engineer | 🎬 YouTube Creator | 📍 Mumbai, Maharashtra, India
 
 I build practical AI for real Indian problems — Hinglish language, YouTube creators, farmers, students, cricket fans and UPI users. As a YouTube creator myself, my projects come from real creator problems.
 
@@ -32,6 +32,9 @@ I have built **50 runnable AI/ML projects** — every one with working code, REA
 
 📂 Categories: NLP/Hinglish · Creator Tools · Finance · Education · Agriculture · Computer Vision · Recommendation · Games AI · Chatbots · Security · Sports · Weather · Health · Productivity
 
+## 🎓 Education
+- **B.Tech in Computer Science Engineering (AI & ML)**
+
 ## 📈 Currently Learning
 - Deep Learning (TensorFlow / PyTorch)
 - Transformer models for Hindi NLP
@@ -40,7 +43,7 @@ I have built **50 runnable AI/ML projects** — every one with working code, REA
 ## 📫 Connect With Me
 - 🎬 YouTube: *(add your channel link)*
 - 💼 LinkedIn: *(add your LinkedIn)*
-- 📧 Email: *(add your email)*
+- 📧 Email: shahnawazhussainsayyed313@gmail.com
 
 > "AI tabhi kaam ka hai jab woh aam Indian ki zindagi asaan kare."
 > *(AI is only useful when it makes an ordinary Indian's life easier.)*
