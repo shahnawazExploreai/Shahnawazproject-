@@ -1,6 +1,32 @@
-# 50 AI/ML Projects by Shahnawaz Hussain
+# 🤖 50 AI/ML Projects by Shahnawaz Hussain
 
-50 original, runnable AI/ML projects focused on Indian problems — Hinglish NLP, YouTube creator tools, UPI fraud, farming, education, sports, health aur Bollywood. Har project mein working code, README, sample/demo data aur tests hain. Koi API key nahi chahiye.
+![Python](https://img.shields.io/badge/Python-3.x-blue) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-scikit--learn-orange) ![NLP](https://img.shields.io/badge/NLP-Hinglish-green) ![Projects](https://img.shields.io/badge/Projects-50-brightgreen) ![Status](https://img.shields.io/badge/All%20Projects-Working%20%E2%9C%85-success)
+
+**50 original, runnable AI/ML projects focused on real Indian problems** — Hinglish NLP, YouTube creator tools, UPI fraud detection, farming, education, sports, health and Bollywood. Every project includes working code, a README, sample/demo data and tests. No API keys required.
+
+> 👨‍💻 **About the author:** Shahnawaz Hussain — aspiring AI/ML Engineer and YouTube creator from India, building practical AI for Indian users.
+
+## ⭐ Featured Projects
+
+| Project | What it does |
+|---------|--------------|
+| [hinglish-sentiment-analyzer](hinglish-sentiment-analyzer/) | Detects sentiment + emotion in Roman Hindi / Hinglish comments |
+| [thumbnail-ctr-predictor](thumbnail-ctr-predictor/) | Predicts YouTube thumbnail click-through score from image features |
+| [hindi-fake-news-detector](hindi-fake-news-detector/) | Classifies Hindi headlines as real/fake with clickbait signals |
+| [upi-fraud-detector](upi-fraud-detector/) | Anomaly detection on UPI transactions |
+| [crop-disease-advisor](crop-disease-advisor/) | Leaf-image disease detection with Hindi treatment advice |
+| [ipl-win-probability](ipl-win-probability/) | Live IPL win probability model |
+
+## 🚀 How to run any project
+
+```bash
+cd <project-folder>
+pip install -r requirements.txt
+python main.py
+python tests/test_basic.py
+```
+
+## 📂 All 50 Projects
 
 ## NLP / Hinglish
 
