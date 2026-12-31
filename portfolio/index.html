@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shahnawaz Hussain — AI/ML Engineer & YouTube Creator</title>
+<meta name="description" content="Portfolio of Shahnawaz Hussain, aspiring AI/ML engineer from India. 50 working AI/ML projects: Hinglish NLP, computer vision, fraud detection, creator tools and more.">
+<style>
+:root{
+  --bg:#070b18; --bg2:#0b1226; --card:rgba(255,255,255,.045); --border:rgba(255,255,255,.10);
+  --text:#eef2ff; --muted:#a7b3d6; --orange:#ff8c1a; --orange2:#ffb347; --blue:#3d8bff; --cyan:#38e1ff;
+  --radius:18px; --max:1160px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  background:
+    radial-gradient(1100px 600px at 85% -10%, rgba(61,139,255,.28), transparent 60%),
+    radial-gradient(900px 550px at -10% 25%, rgba(255,140,26,.20), transparent 60%),
+    linear-gradient(180deg,var(--bg),var(--bg2) 45%,var(--bg));
+  color:var(--text); line-height:1.65; overflow-x:hidden;
+}
+a{color:var(--cyan);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+section{padding:84px 0 20px}
+h2{font-size:clamp(28px,4.5vw,40px);font-weight:800;letter-spacing:-.5px;margin-bottom:8px}
+h2 .accent{background:linear-gradient(90deg,var(--orange),var(--orange2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);max-width:760px;margin-bottom:34px;font-size:17px}
+/* ---------- Nav ---------- */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;backdrop-filter:blur(14px);background:rgba(7,11,24,.72);border-bottom:1px solid var(--border)}
+.nav-in{max-width:var(--max);margin:0 auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:900;font-size:20px;letter-spacing:.4px;color:var(--text)}
+.logo span{color:var(--orange)}
+.nav-links{display:flex;gap:22px;font-size:15px}
+.nav-links a{color:var(--muted);font-weight:600}
+.nav-links a:hover{color:var(--text);text-decoration:none}
+@media(max-width:760px){.nav-links{display:none}}
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 70px;overflow:hidden}
+#bg3d{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-fade{position:absolute;inset:auto 0 0 0;height:180px;background:linear-gradient(180deg,transparent,var(--bg));pointer-events:none}
+.hero-in{position:relative;z-index:2;width:100%}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,140,26,.55);color:var(--orange2);
+  background:rgba(255,140,26,.10);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.6px;text-transform:uppercase}
+.badge i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 10px #3ddc84;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.hero h1{font-size:clamp(42px,8.5vw,84px);line-height:1.04;font-weight:900;letter-spacing:-1.5px;margin:20px 0 6px}
+.hero h1 .grad{background:linear-gradient(92deg,var(--orange),var(--orange2) 45%,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(19px,3.4vw,28px);font-weight:700;color:#cfe0ff;min-height:1.5em}
+.role .cursor{color:var(--orange);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p{color:var(--muted);font-size:clamp(16px,2.4vw,19px);max-width:680px;margin:16px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:800;font-size:16px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);text-decoration:none}
+.btn-primary{background:linear-gradient(92deg,var(--orange),#ff6a00);color:#fff;box-shadow:0 12px 34px rgba(255,120,0,.38)}
+.btn-ghost{border:1.5px solid var(--border);color:var(--text);background:rgba(255,255,255,.04)}
+/* ---------- Stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:54px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px 14px;text-align:center;backdrop-filter:blur(8px)}
+.stat b{display:block;font-size:clamp(28px,5vw,42px);font-weight:900;background:linear-gradient(90deg,var(--orange2),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:14px;font-weight:600}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+/* ---------- About / cards ---------- */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px}
+.panel h3{font-size:20px;margin-bottom:10px}
+.panel p{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.chip{border:1px solid var(--border);background:rgba(61,139,255,.10);color:#cfe0ff;padding:6px 13px;border-radius:999px;font-size:13.5px;font-weight:600}
+/* ---------- Skills ---------- */
+.skill{margin-bottom:20px}
+.skill-head{display:flex;justify-content:space-between;font-weight:700;margin-bottom:7px;font-size:15.5px}
+.skill-head span:last-child{color:var(--orange2)}
+.bar{height:11px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--orange));transition:width 1.4s cubic-bezier(.22,1,.36,1)}
+/* ---------- Projects ---------- */
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(315px,1fr));gap:20px;perspective:1200px}
+.card{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.025));
+  border:1px solid var(--border);border-radius:var(--radius);padding:26px;transform-style:preserve-3d;
+  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;will-change:transform}
+.card:hover{border-color:rgba(255,140,26,.65);box-shadow:0 24px 50px rgba(0,0,0,.45),0 0 0 1px rgba(255,140,26,.25)}
+.card .icon{font-size:34px;display:block;margin-bottom:14px;transform:translateZ(38px)}
+.card h3{font-size:19px;margin-bottom:8px;transform:translateZ(30px)}
+.card p{color:var(--muted);font-size:15px;transform:translateZ(22px)}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 18px;transform:translateZ(22px)}
+.tag{font-size:12px;font-weight:700;color:var(--orange2);border:1px solid rgba(255,140,26,.45);padding:3px 10px;border-radius:999px}
+.card .open{font-weight:800;color:var(--cyan);transform:translateZ(26px);display:inline-block}
+/* ---------- Categories ---------- */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.cat{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px;transition:transform .25s,border-color .25s}
+.cat:hover{transform:translateY(-5px);border-color:rgba(61,139,255,.7)}
+.cat .icon{font-size:27px}
+.cat h3{font-size:16.5px;margin:9px 0 5px}
+.cat p{color:var(--muted);font-size:14px}
+/* ---------- Creator / roadmap ---------- */
+.creator{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.creator .panel{position:relative;overflow:hidden}
+.creator .panel::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--orange),var(--cyan))}
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.step{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:26px}
+.step b.num{display:inline-flex;width:42px;height:42px;border-radius:50%;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--orange),#ff6a00);color:#fff;font-size:18px;margin-bottom:14px;box-shadow:0 8px 22px rgba(255,120,0,.4)}
+.step h3{margin-bottom:8px;font-size:18px}
+.step p{color:var(--muted);font-size:15px}
+/* ---------- Contact / footer ---------- */
+.contact-box{text-align:center;background:linear-gradient(160deg,rgba(255,140,26,.13),rgba(61,139,255,.13));
+  border:1px solid var(--border);border-radius:24px;padding:52px 26px}
+.contact-box h2{margin-bottom:12px}
+.contact-box p{color:var(--muted);max-width:620px;margin:0 auto 28px}
+.placeholder{border:1.5px dashed rgba(255,179,71,.65);color:var(--orange2);border-radius:999px;padding:13px 24px;font-weight:700;display:inline-block;margin:5px}
+footer{padding:44px 0 36px;text-align:center;color:var(--muted);font-size:14.5px;border-top:1px solid var(--border);margin-top:84px}
+footer .quote{font-style:italic;color:#cfe0ff;margin-bottom:8px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="#top">SHAHNAWAZ<span>.</span>AI</a>
+    <div class="nav-links">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#creator">Creator Work</a><a href="#roadmap">Roadmap</a><a href="#contact">Contact</a>
+    </div>
+    <a class="btn btn-primary" style="padding:9px 20px;font-size:14.5px" href="https://github.com/shahnawazExploreai" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div class="hero-fade"></div>
+  <div class="wrap hero-in">
+    <span class="badge"><i></i> Open to AI/ML opportunities</span>
+    <h1>Shahnawaz<br><span class="grad">Hussain</span></h1>
+    <div class="role"><span id="typed">AI/ML Engineer</span><span class="cursor">|</span></div>
+    <p>I build practical AI for real Indian problems — Hinglish language, YouTube creators, farmers, students and UPI users. <strong style="color:#fff">50 working AI/ML projects</strong>, every one runnable, documented and tested.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="#projects">Explore 50 Projects</a>
+      <a class="btn btn-ghost" href="https://github.com/shahnawazExploreai/Shahnawazproject-" target="_blank" rel="noopener">View on GitHub ↗</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b data-count="50">0</b><span>AI/ML Projects</span></div>
+      <div class="stat"><b data-count="14">0</b><span>Categories</span></div>
+      <div class="stat"><b data-count="310">0</b><span>Files of Code &amp; Docs</span></div>
+      <div class="stat"><b data-count="100" data-suffix="%">0</b><span>Projects Verified Working</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="about"><div class="wrap reveal">
+  <h2>About <span class="accent">Me</span></h2>
+  <p class="lead">An aspiring AI/ML engineer and YouTube creator from India. Because I create content myself, my projects start from real problems — a creator who needs a better thumbnail, a student who needs a study plan, a farmer who needs crop advice in Hindi.</p>
+  <div class="grid2">
+    <div class="panel">
+      <h3>🤖 AI / Machine Learning</h3>
+      <p>Hands-on with the full ML workflow: data generation and cleaning, feature engineering, model training with scikit-learn, evaluation, and clean, documented, runnable code. Special interest in NLP for Hindi and Hinglish — the way crores of Indians actually type.</p>
+      <div class="chips"><span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">NLP</span><span class="chip">Computer Vision</span><span class="chip">Recommenders</span><span class="chip">Anomaly Detection</span></div>
+    </div>
+    <div class="panel">
+      <h3>🎬 Content Creation</h3>
+      <p>I produce science videos about black holes and an original anime series, <strong style="color:#fff">DO CHEHRE</strong> — scripting, voice, animation, thumbnails and YouTube SEO end to end. Creating for a real audience taught me to ship, measure and improve.</p>
+      <div class="chips"><span class="chip">Video Production</span><span class="chip">Thumbnail Design</span><span class="chip">YouTube SEO</span><span class="chip">Storytelling</span><span class="chip">Animation</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap reveal">
+  <h2>Technical <span class="accent">Skills</span></h2>
+  <p class="lead">Built through 50 shipped projects — not just tutorials.</p>
+  <div class="grid2">
+    <div>
+      <div class="skill"><div class="skill-head"><span>Python</span><span>90%</span></div><div class="bar"><i data-w="90"></i></div></div>
+      <div class="skill"><div class="skill-head"><span>Machine Learning (scikit-learn)</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+      <div class="skill"><div class="skill-head"><span>NLP — TF-IDF, Hindi/Hinglish</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+      <div class="skill"><div class="skill-head"><span>Data — NumPy &amp; Pandas</span><span>80%</span></div><div class="bar"><i data-w="80"></i></div></div>
+    </div>
+    <div>
+      <div class="skill"><div class="skill-head"><span>Computer Vision (Pillow, classical CV)</span><span>75%</span></div><div class="bar"><i data-w="75"></i></div></div>
+      <div class="skill"><div class="skill-head"><span>Algorithms — Minimax, A*, DP</span><span>80%</span></div><div class="bar"><i data-w="80"></i></div></div>
+      <div class="skill"><div class="skill-head"><span>Video Production &amp; Thumbnails</span><span>90%</span></div><div class="bar"><i data-w="90"></i></div></div>
+      <div class="skill"><div class="skill-head"><span>YouTube SEO &amp; Growth</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+    </div>
+  </div>
+  <div class="chips" style="margin-top:26px">
+    <span class="chip">Random Forest</span><span class="chip">Logistic Regression</span><span class="chip">Naive Bayes</span>
+    <span class="chip">Isolation Forest</span><span class="chip">K-Means</span><span class="chip">Feature Engineering</span>
+    <span class="chip">Synthetic Data</span><span class="chip">Git &amp; GitHub</span><span class="chip">Testing</span><span class="chip">Documentation</span>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap reveal">
+  <h2>Featured <span class="accent">Projects</span></h2>
+  <p class="lead">10 highlights from my 50-project AI/ML collection. Every project runs locally with no API key, and includes a README, sample data and tests. Hover or tap a card — they tilt in 3D.</p>
+  <div class="projects" id="projectGrid"></div>
+  <div style="text-align:center;margin-top:38px">
+    <a class="btn btn-primary" href="https://github.com/shahnawazExploreai/Shahnawazproject-" target="_blank" rel="noopener">See All 50 Projects on GitHub ↗</a>
+  </div>
+</div></section>
+
+<section id="categories"><div class="wrap reveal">
+  <h2>All <span class="accent">Categories</span></h2>
+  <p class="lead">50 projects across 14 domains — breadth with depth, all focused on Indian users.</p>
+  <div class="cats" id="catGrid"></div>
+</div></section>
+
+<section id="creator"><div class="wrap reveal">
+  <h2>Creator <span class="accent">Work</span></h2>
+  <p class="lead">AI skills meet real audience experience.</p>
+  <div class="creator">
+    <div class="panel">
+      <h3>🕳️ Black Hole Science Videos</h3>
+      <p>Researched, scripted and animated long-form YouTube videos answering questions like <em>“Are we living inside a black hole?”</em> — with professional thumbnails, SEO titles and chapters built for retention.</p>
+    </div>
+    <div class="panel">
+      <h3>🎭 DO CHEHRE — Original Anime Series</h3>
+      <p>My own animated series about a boy with two faces and two lives in a Mumbai college. Original story, characters, dialogue, background music and cinematic episode production.</p>
+    </div>
+    <div class="panel">
+      <h3>🖼️ Thumbnail &amp; Video Services</h3>
+      <p>Professional, click-worthy thumbnails and videos for creators — the same creator insight that powers my Thumbnail CTR Predictor and YouTube Title Generator projects.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="roadmap"><div class="wrap reveal">
+  <h2>Learning <span class="accent">Roadmap</span></h2>
+  <p class="lead">Where I am heading next.</p>
+  <div class="road">
+    <div class="step"><b class="num">1</b><h3>Deep Learning</h3><p>Neural networks with TensorFlow and PyTorch — moving from classical ML to deep models for vision and language.</p></div>
+    <div class="step"><b class="num">2</b><h3>Transformers for Hindi NLP</h3><p>Fine-tuning transformer models for Hindi and Hinglish understanding, generation and chatbots.</p></div>
+    <div class="step"><b class="num">3</b><h3>Model Deployment</h3><p>Shipping models as real products with FastAPI and Docker — from notebook to live API.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap reveal">
+  <div class="contact-box">
+    <h2>Let's Build Something <span class="accent">Great</span></h2>
+    <p>I am looking for AI/ML opportunities where I can learn fast, ship real products and grow with a strong team. My code speaks first — start with GitHub.</p>
+    <div class="btns" style="justify-content:center">
+      <a class="btn btn-primary" href="https://github.com/shahnawazExploreai" target="_blank" rel="noopener">GitHub Profile ↗</a>
+      <a class="btn btn-ghost" href="https://github.com/shahnawazExploreai/Shahnawazproject-" target="_blank" rel="noopener">50 AI/ML Projects ↗</a>
+    </div>
+    <div style="margin-top:26px">
+      <span class="placeholder">📧 Email — add yours here</span>
+      <span class="placeholder">💼 LinkedIn — add yours here</span>
+      <span class="placeholder">🎬 YouTube — add your channel here</span>
+    </div>
+  </div>
+</div></section>
+
+<footer>
+  <div class="wrap">
+    <p class="quote">“AI tabhi kaam ka hai jab woh aam Indian ki zindagi asaan kare.”</p>
+    <p>© Shahnawaz Hussain · AI/ML Engineer &amp; YouTube Creator · India 🇮🇳</p>
+  </div>
+</footer>
+
+<script>
+/* ================= Data ================= */
+var REPO = "https://github.com/shahnawazExploreai/Shahnawazproject-/tree/main/";
+var PROJECTS = [
+  ["💬","Hinglish Sentiment Analyzer","Detects sentiment and emotion in Roman Hindi / Hinglish comments — the way India actually types.","hinglish-sentiment-analyzer",["NLP","TF-IDF","Logistic Regression"]],
+  ["🖼️","Thumbnail CTR Predictor","Predicts a YouTube thumbnail's click-through score from image features like colour, contrast and text area.","thumbnail-ctr-predictor",["Computer Vision","Regression","Creator AI"]],
+  ["📰","Hindi Fake News Detector","Classifies Hindi headlines as real or fake using clickbait and credibility signals.","hindi-fake-news-detector",["NLP","Naive Bayes","Hindi"]],
+  ["🛡️","UPI Fraud Detector","Flags suspicious UPI transactions with anomaly detection before money is lost.","upi-fraud-detector",["Isolation Forest","FinTech","Anomaly Detection"]],
+  ["🌾","Crop Disease Advisor","Identifies crop leaf disease from an image and gives treatment advice in Hindi for farmers.","crop-disease-advisor",["Computer Vision","Agriculture","Hindi"]],
+  ["🏏","IPL Win Probability","Live win-probability model for IPL run chases, updated ball by ball.","ipl-win-probability",["Sports Analytics","ML Model"]],
+  ["🎓","College FAQ Chatbot","Answers student questions in Hinglish using TF-IDF retrieval over college FAQs.","college-faq-chatbot",["Chatbot","TF-IDF","NLP"]],
+  ["♟️","Tic-Tac-Toe AI","An unbeatable tic-tac-toe opponent powered by the minimax algorithm.","tic-tac-toe-ai",["Game AI","Minimax","Algorithms"]],
+  ["🎬","Movie Recommender India","Content-based Bollywood movie recommender — liked one film, get similar ones instantly.","movie-recommender-india",["Recommender","Cosine Similarity"]],
+  ["🎙️","Voice Notes AI","Turns raw notes into a clean summary, action items and keywords automatically.","voice-notes-ai",["NLP","Summarization","Productivity"]]
+];
+var CATEGORIES = [
+  ["🗣️","NLP / Hinglish","Sentiment, fake news, spell correction, chat analysis and summarization for Hindi & Hinglish."],
+  ["🎥","Creator Tools","Thumbnail CTR prediction, title generation and SEO keyword tools for YouTubers."],
+  ["💰","Finance","UPI fraud, stock trends, loan eligibility, rent, tax and expense intelligence."],
+  ["📚","Education","Resume matching, study planning, marks prediction and placement readiness."],
+  ["🌱","Agriculture","Crop disease, watering, fertilizer and mandi price forecasting for farmers."],
+  ["👁️","Computer Vision","Traffic signs, colour palettes, image compression and document scanning."],
+  ["🎯","Recommendation","Bollywood movies, Indian recipes and Hindi books, matched to your taste."],
+  ["🎮","Games AI","Minimax tic-tac-toe, A* maze solver and backtracking Sudoku solver."],
+  ["🤖","Chatbots","College FAQ and railway enquiry bots that understand Hinglish."],
+  ["🔐","Security","Password strength checking and email phishing detection."],
+  ["🏆","Sports","Cricket score prediction and IPL win probability."],
+  ["🌦️","Weather","Rain prediction for India and Delhi AQI forecasting."],
+  ["❤️","Health","Diabetes risk screening demo and wellness journal analysis."],
+  ["⚡","Productivity","Voice notes intelligence and budget travel itinerary planning."]
+];
+
+/* ================= Render cards ================= */
+(function(){
+  var grid = document.getElementById("projectGrid");
+  PROJECTS.forEach(function(p){
+    var a = document.createElement("article");
+    a.className = "card tilt";
+    a.innerHTML = '<span class="icon">'+p[0]+'</span><h3>'+p[1]+'</h3><p>'+p[2]+'</p>'+
+      '<div class="tags">'+p[4].map(function(t){return '<span class="tag">'+t+'</span>';}).join("")+'</div>'+
+      '<a class="open" href="'+REPO+p[3]+'" target="_blank" rel="noopener">View Code on GitHub →</a>';
+    grid.appendChild(a);
+  });
+  var cats = document.getElementById("catGrid");
+  CATEGORIES.forEach(function(c){
+    var d = document.createElement("div");
+    d.className = "cat";
+    d.innerHTML = '<span class="icon">'+c[0]+'</span><h3>'+c[1]+'</h3><p>'+c[2]+'</p>';
+    cats.appendChild(d);
+  });
+})();
+
+/* ================= Typing roles ================= */
+(function(){
+  var roles = ["AI/ML Engineer","YouTube Creator","Hinglish NLP Builder","50 Projects. All Working.","Future Deep Learning Engineer"];
+  var el = document.getElementById("typed"), ri = 0, ci = roles[0].length, deleting = true;
+  function tick(){
+    var word = roles[ri];
+    if(deleting){ ci--; if(ci === 0){ deleting = false; ri = (ri+1) % roles.length; } }
+    else { ci++; if(ci === roles[ri].length){ deleting = true; el.textContent = roles[ri]; setTimeout(tick, 1700); return; } }
+    el.textContent = roles[ri].slice(0, ci);
+    setTimeout(tick, deleting ? 38 : 72);
+  }
+  setTimeout(tick, 1700);
+})();
+
+/* ================= Scroll reveal + counters + skill bars ================= */
+(function(){
+  function animateCount(el){
+    var target = +el.getAttribute("data-count"), suffix = el.getAttribute("data-suffix") || "";
+    var start = null;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / 1600, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1-p, 3))) + suffix;
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if(!("IntersectionObserver" in window)){
+    document.querySelectorAll(".reveal").forEach(function(e){ e.classList.add("visible"); });
+    document.querySelectorAll("[data-count]").forEach(animateCount);
+    document.querySelectorAll(".bar i").forEach(function(b){ b.style.width = b.getAttribute("data-w") + "%"; });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      en.target.classList.add("visible");
+      en.target.querySelectorAll("[data-count]").forEach(animateCount);
+      en.target.querySelectorAll(".bar i").forEach(function(b){ b.style.width = b.getAttribute("data-w") + "%"; });
+      io.unobserve(en.target);
+    });
+  }, {threshold: .16});
+  document.querySelectorAll(".reveal, .hero").forEach(function(e){ io.observe(e); });
+})();
+
+/* ================= 3D tilt cards ================= */
+(function(){
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.querySelectorAll(".tilt").forEach(function(card){
+    function move(x, y){
+      var r = card.getBoundingClientRect();
+      var px = (x - r.left) / r.width - .5, py = (y - r.top) / r.height - .5;
+      card.style.transform = "rotateY(" + (px * 16) + "deg) rotateX(" + (-py * 16) + "deg) translateY(-5px)";
+    }
+    card.addEventListener("mousemove", function(e){ move(e.clientX, e.clientY); });
+    card.addEventListener("touchmove", function(e){ if(e.touches[0]) move(e.touches[0].clientX, e.touches[0].clientY); }, {passive:true});
+    ["mouseleave","touchend"].forEach(function(ev){
+      card.addEventListener(ev, function(){ card.style.transform = ""; });
+    });
+  });
+})();
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ================= Three.js neural particle sphere (graceful fallback) ================= */
+(function(){
+  var canvas = document.getElementById("bg3d");
+  if(!canvas || typeof THREE === "undefined") return; /* CSS gradient fallback stays */
+  try{
+    var renderer = new THREE.WebGLRenderer({canvas: canvas, alpha: true, antialias: true});
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    var scene = new THREE.Scene();
+    var camera = new THREE.PerspectiveCamera(58, 1, .1, 100);
+    camera.position.z = 15;
+
+    var group = new THREE.Group();
+    scene.add(group);
+    group.position.x = 3.4;
+
+    /* Particle sphere */
+    var N = 900, pos = new Float32Array(N * 3), pts = [];
+    for(var i = 0; i < N; i++){
+      var phi = Math.acos(1 - 2 * (i + .5) / N);
+      var theta = Math.PI * (1 + Math.sqrt(5)) * i;
+      var r = 4.6 + (Math.random() - .5) * .55;
+      var x = r * Math.cos(theta) * Math.sin(phi),
+          y = r * Math.sin(theta) * Math.sin(phi),
+          z = r * Math.cos(phi);
+      pos.set([x, y, z], i * 3);
+      pts.push(new THREE.Vector3(x, y, z));
+    }
+    var pGeo = new THREE.BufferGeometry();
+    pGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+    group.add(new THREE.Points(pGeo, new THREE.PointsMaterial({
+      color: 0xffa63d, size: .075, transparent: true, opacity: .95
+    })));
+
+    /* Neural links between near neighbours */
+    var linePos = [];
+    for(var a = 0; a < N; a += 3){
+      for(var b = a + 3; b < N; b += 3){
+        if(pts[a].distanceTo(pts[b]) < 1.55) linePos.push(pts[a].x, pts[a].y, pts[a].z, pts[b].x, pts[b].y, pts[b].z);
+        if(linePos.length > 9000) break;
+      }
+      if(linePos.length > 9000) break;
+    }
+    var lGeo = new THREE.BufferGeometry();
+    lGeo.setAttribute("position", new THREE.BufferAttribute(new Float32Array(linePos), 3));
+    group.add(new THREE.LineSegments(lGeo, new THREE.LineBasicMaterial({
+      color: 0x3d8bff, transparent: true, opacity: .28
+    })));
+
+    /* Inner wireframe core + orbit rings */
+    var core = new THREE.Mesh(
+      new THREE.IcosahedronGeometry(2.15, 1),
+      new THREE.MeshBasicMaterial({color: 0x38e1ff, wireframe: true, transparent: true, opacity: .30})
+    );
+    group.add(core);
+    [5.6, 6.3].forEach(function(radius, idx){
+      var ring = new THREE.Mesh(
+        new THREE.TorusGeometry(radius, .016, 8, 140),
+        new THREE.MeshBasicMaterial({color: idx ? 0xff8c1a : 0x3d8bff, transparent: true, opacity: .5})
+      );
+      ring.rotation.x = Math.PI / 2.35 + idx * .5;
+      ring.rotation.y = idx * .8;
+      ring.name = "ring" + idx;
+      group.add(ring);
+    });
+
+    /* Floating starfield */
+    var sN = 420, sPos = new Float32Array(sN * 3);
+    for(var s = 0; s < sN; s++){
+      sPos.set([(Math.random()-.5)*46, (Math.random()-.5)*28, -6 - Math.random()*16], s * 3);
+    }
+    var sGeo = new THREE.BufferGeometry();
+    sGeo.setAttribute("position", new THREE.BufferAttribute(sPos, 3));
+    scene.add(new THREE.Points(sGeo, new THREE.PointsMaterial({
+      color: 0x9fc2ff, size: .06, transparent: true, opacity: .75
+    })));
+
+    var mx = 0, my = 0, tx = 0, ty = 0;
+    window.addEventListener("mousemove", function(e){
+      tx = (e.clientX / window.innerWidth - .5) * 2;
+      ty = (e.clientY / window.innerHeight - .5) * 2;
+    }, {passive: true});
+    window.addEventListener("touchmove", function(e){
+      if(e.touches[0]){
+        tx = (e.touches[0].clientX / window.innerWidth - .5) * 2;
+        ty = (e.touches[0].clientY / window.innerHeight - .5) * 2;
+      }
+    }, {passive: true});
+
+    function resize(){
+      var w = canvas.clientWidth || window.innerWidth;
+      var h = canvas.clientHeight || window.innerHeight;
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+      group.position.x = w < 760 ? 0 : 3.4;
+      group.position.y = w < 760 ? 2.6 : 0;
+      var sc = w < 760 ? .72 : 1;
+      group.scale.set(sc, sc, sc);
+    }
+    window.addEventListener("resize", resize);
+    resize();
+
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var clock = new THREE.Clock();
+    (function animate(){
+      requestAnimationFrame(animate);
+      var t = clock.getElapsedTime();
+      mx += (tx - mx) * .045; my += (ty - my) * .045;
+      group.rotation.y = t * .14 + mx * .55;
+      group.rotation.x = Math.sin(t * .3) * .14 + my * .38;
+      core.rotation.y = -t * .35; core.rotation.x = t * .22;
+      var r0 = group.getObjectByName("ring0"), r1 = group.getObjectByName("ring1");
+      if(r0) r0.rotation.z = t * .25;
+      if(r1) r1.rotation.z = -t * .18;
+      camera.position.x = mx * 1.1;
+      camera.position.y = -my * .8;
+      camera.lookAt(0, 0, 0);
+      renderer.render(scene, camera);
+      if(reduced) return;
+    })();
+  }catch(err){ /* WebGL unavailable: CSS gradient fallback remains */ }
+})();
+</script>
+</body>
+</html>
