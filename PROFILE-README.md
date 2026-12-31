@@ -1,43 +1,46 @@
 # Hi, I'm Shahnawaz Hussain 👋
 
-**Aspiring AI/ML Engineer | India 🇮🇳**
+### 🤖 Aspiring AI/ML Engineer | 🎬 YouTube Creator | 🇮🇳 India
 
-Main Indian problems ke liye AI banata hoon — Hinglish language, YouTube creators, kisaan, students, cricket fans aur UPI users ke liye. Saath mein main ek YouTube creator bhi hoon, isliye mere projects real creator problems se aate hain.
+I build practical AI for real Indian problems — Hinglish language, YouTube creators, farmers, students, cricket fans and UPI users. As a YouTube creator myself, my projects come from real creator problems.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 🛠️ Skills
 - **Languages:** Python
-- **ML:** scikit-learn, TF-IDF/NLP, Random Forest, Logistic Regression, Anomaly Detection, Recommender Systems, K-Means
+- **Machine Learning:** scikit-learn, TF-IDF / NLP, Random Forest, Logistic Regression, Naive Bayes, Isolation Forest, K-Means, Recommender Systems
 - **Data:** NumPy, Pandas, feature engineering, synthetic data generation
 - **Computer Vision:** Pillow, classical CV features, image processing
 - **Algorithms:** Minimax, A* search, backtracking, knapsack DP, edit distance
-- **Creator Tech:** Video editing, thumbnail design, YouTube SEO
+- **Creator Tech:** Video production, thumbnail design, YouTube SEO
 
 ## 🚀 50 AI/ML Projects
-Maine **50 runnable AI/ML projects** banaye hain — har ek mein working code, README aur tests hain. Kuch khaas:
+I have built **50 runnable AI/ML projects** — every one with working code, README, sample data and tests, all in one repository: **[Shahnawazproject-](https://github.com/shahnawazExploreai/Shahnawazproject-)**
 
-| Project | Description |
-|---------|-------------|
-| Hinglish Sentiment Analyzer | Roman Hindi comments ka sentiment + emotion |
-| Thumbnail CTR Predictor | Thumbnail image se click score prediction |
-| Hindi Fake News Detector | Clickbait signals ke saath headline credibility |
-| UPI Fraud Detector | Isolation Forest se transaction anomaly detection |
-| Crop Disease Advisor | Leaf image se bimari + Hindi treatment advice |
-| IPL Win Probability | Live chase jeet ki probability |
-| College FAQ Chatbot | Hinglish sawalon ke jawab TF-IDF retrieval se |
-| Tic-Tac-Toe AI | Minimax wala unbeatable AI |
-| Movie Recommender India | Bollywood content-based recommender |
-| Voice Notes AI | Notes se summary + action items |
+| ⭐ Featured Project | What it does |
+|---|---|
+| [Hinglish Sentiment Analyzer](https://github.com/shahnawazExploreai/Shahnawazproject-/tree/main/hinglish-sentiment-analyzer) | Sentiment + emotion detection for Roman Hindi comments |
+| [Thumbnail CTR Predictor](https://github.com/shahnawazExploreai/Shahnawazproject-/tree/main/thumbnail-ctr-predictor) | Predicts YouTube thumbnail click score from image features |
+| [Hindi Fake News Detector](https://github.com/shahnawazExploreai/Shahnawazproject-/tree/main/hindi-fake-news-detector) | Hindi headline credibility with clickbait signals |
+| [UPI Fraud Detector](https://github.com/shahnawazExploreai/Shahnawazproject-/tree/main/upi-fraud-detector) | Transaction anomaly detection with Isolation Forest |
+| [Crop Disease Advisor](https://github.com/shahnawazExploreai/Shahnawazproject-/tree/main/crop-disease-advisor) | Leaf-image disease detection with Hindi treatment advice |
+| [IPL Win Probability](https://github.com/shahnawazExploreai/Shahnawazproject-/tree/main/ipl-win-probability) | Live IPL chase win probability model |
+| [College FAQ Chatbot](https://github.com/shahnawazExploreai/Shahnawazproject-/tree/main/college-faq-chatbot) | Hinglish question answering with TF-IDF retrieval |
+| [Tic-Tac-Toe AI](https://github.com/shahnawazExploreai/Shahnawazproject-/tree/main/tic-tac-toe-ai) | Unbeatable AI using the minimax algorithm |
+| [Movie Recommender India](https://github.com/shahnawazExploreai/Shahnawazproject-/tree/main/movie-recommender-india) | Bollywood content-based recommender |
+| [Voice Notes AI](https://github.com/shahnawazExploreai/Shahnawazproject-/tree/main/voice-notes-ai) | Summary + action items from notes |
 
-Poori list categories ke saath index README mein hai.
+📂 Categories: NLP/Hinglish · Creator Tools · Finance · Education · Agriculture · Computer Vision · Recommendation · Games AI · Chatbots · Security · Sports · Weather · Health · Productivity
 
 ## 📈 Currently Learning
-- Deep Learning (TensorFlow/PyTorch)
+- Deep Learning (TensorFlow / PyTorch)
 - Transformer models for Hindi NLP
 - Model deployment (FastAPI + Docker)
 
-## 📫 Connect
-- YouTube: *(apna channel link yahan dalo)*
-- LinkedIn: *(apna LinkedIn yahan dalo)*
-- Email: *(apna email yahan dalo)*
+## 📫 Connect With Me
+- 🎬 YouTube: *(add your channel link)*
+- 💼 LinkedIn: *(add your LinkedIn)*
+- 📧 Email: *(add your email)*
 
 > "AI tabhi kaam ka hai jab woh aam Indian ki zindagi asaan kare."
+> *(AI is only useful when it makes an ordinary Indian's life easier.)*
