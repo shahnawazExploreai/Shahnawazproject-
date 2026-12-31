@@ -63,6 +63,19 @@ nav{position:fixed;inset:0 0 auto 0;z-index:50;backdrop-filter:blur(14px);backgr
 .stat b{display:block;font-size:clamp(28px,5vw,42px);font-weight:900;background:linear-gradient(90deg,var(--orange2),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat span{color:var(--muted);font-size:14px;font-weight:600}
 @media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){
+  section{padding:58px 0 12px}
+  .hero{padding:104px 0 54px;min-height:auto}
+  .hero p{font-size:16px}
+  .btn{padding:13px 22px;font-size:15px}
+  .btns .btn{flex:1 1 auto;text-align:center}
+  .panel,.card,.step,.cat{padding:21px}
+  .contact-box{padding:38px 18px}
+  .placeholder{display:block;margin:8px auto;max-width:340px}
+  .stat{padding:17px 8px}
+  .lead{font-size:15.5px}
+}
+@media(min-width:1200px){.hero h1{font-size:88px}.lead{font-size:18px}}
 /* ---------- Reveal ---------- */
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
 .reveal.visible{opacity:1;transform:none}
@@ -82,7 +95,7 @@ nav{position:fixed;inset:0 0 auto 0;z-index:50;backdrop-filter:blur(14px);backgr
 .bar{height:11px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
 .bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--orange));transition:width 1.4s cubic-bezier(.22,1,.36,1)}
 /* ---------- Projects ---------- */
-.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(315px,1fr));gap:20px;perspective:1200px}
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(315px,100%),1fr));gap:20px;perspective:1200px}
 .card{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.025));
   border:1px solid var(--border);border-radius:var(--radius);padding:26px;transform-style:preserve-3d;
   transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;will-change:transform}
@@ -94,7 +107,7 @@ nav{position:fixed;inset:0 0 auto 0;z-index:50;backdrop-filter:blur(14px);backgr
 .tag{font-size:12px;font-weight:700;color:var(--orange2);border:1px solid rgba(255,140,26,.45);padding:3px 10px;border-radius:999px}
 .card .open{font-weight:800;color:var(--cyan);transform:translateZ(26px);display:inline-block}
 /* ---------- Categories ---------- */
-.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:16px}
 .cat{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px;transition:transform .25s,border-color .25s}
 .cat:hover{transform:translateY(-5px);border-color:rgba(61,139,255,.7)}
 .cat .icon{font-size:27px}
@@ -385,7 +398,7 @@ var CATEGORIES = [
   if(!canvas || typeof THREE === "undefined") return; /* CSS gradient fallback stays */
   try{
     var renderer = new THREE.WebGLRenderer({canvas: canvas, alpha: true, antialias: true});
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, window.innerWidth < 760 ? 1.5 : 2));
     var scene = new THREE.Scene();
     var camera = new THREE.PerspectiveCamera(58, 1, .1, 100);
     camera.position.z = 15;
@@ -395,7 +408,7 @@ var CATEGORIES = [
     group.position.x = 3.4;
 
     /* Particle sphere */
-    var N = 900, pos = new Float32Array(N * 3), pts = [];
+    var N = window.innerWidth < 760 ? 420 : 900, pos = new Float32Array(N * 3), pts = [];
     for(var i = 0; i < N; i++){
       var phi = Math.acos(1 - 2 * (i + .5) / N);
       var theta = Math.PI * (1 + Math.sqrt(5)) * i;
@@ -445,7 +458,7 @@ var CATEGORIES = [
     });
 
     /* Floating starfield */
-    var sN = 420, sPos = new Float32Array(sN * 3);
+    var sN = window.innerWidth < 760 ? 180 : 420, sPos = new Float32Array(sN * 3);
     for(var s = 0; s < sN; s++){
       sPos.set([(Math.random()-.5)*46, (Math.random()-.5)*28, -6 - Math.random()*16], s * 3);
     }
