@@ -1,0 +1,26 @@
+# Travel Itinerary Planner
+
+Budget ke andar best jagahen chun kar India trip ka din-wise plan banata hai knapsack optimization se.
+
+## Features
+- Knapsack optimization (budget vs experience)
+- Day-wise itinerary
+- Rajasthan trip demo data
+
+## Tech
+Python (standard library)
+
+## How to run
+```bash
+pip install -r requirements.txt
+python main.py
+python tests/test_basic.py
+```
+
+## Example output
+Run `python main.py` — demo output console par print hoga. Apna input dene ke liye code mein `demo()` ke samples badlein ya functions import karke use karein.
+
+## Future scope
+- Bada real-world dataset jodna
+- Web UI (Streamlit/Flask) banana
+- Model ko API ke roop mein deploy karna

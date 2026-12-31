@@ -1,0 +1,11 @@
+subject,topic,marks_percent,difficulty,days_since_revision
+Maths,Algebra,45,4,12
+Maths,Trigonometry,60,3,6
+Maths,Calculus,35,5,20
+Physics,Mechanics,55,4,9
+Physics,Optics,70,3,4
+Chemistry,Organic,40,5,15
+Chemistry,Physical,65,3,7
+Biology,Genetics,80,2,3
+English,Grammar,75,2,5
+Computer,Python,90,2,2

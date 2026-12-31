@@ -1,0 +1,4 @@
+AI/ML Engineer Intern
+We need a candidate with Python, Machine Learning, scikit-learn, SQL,
+Deep Learning, TensorFlow, Git, REST APIs and strong communication skills.
+Experience with NLP and model deployment is a plus.

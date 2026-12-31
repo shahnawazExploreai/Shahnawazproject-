@@ -1,0 +1,6 @@
+Shahnawaz Hussain
+Aspiring AI/ML Engineer
+Skills: Python, Machine Learning, scikit-learn, Pandas, NumPy, Data Analysis,
+YouTube Content Creation, Video Editing, Thumbnail Design, Hindi, English
+Projects: Hinglish sentiment analyzer, thumbnail CTR predictor, fake news detector
+Education: Self-taught ML through online courses and projects
